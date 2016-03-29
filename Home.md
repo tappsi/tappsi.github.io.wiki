@@ -3,7 +3,10 @@
 1. Clone the repository
 ```
     git@github.com:tappsi/tappsi.github.io.git
+    gem install bundle
+    bundler install
 ```
+
 2. Switch to ``source` branch.
 
 3. [Create a new post](http://octopress.org/docs/blogging/)
