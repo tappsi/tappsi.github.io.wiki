@@ -30,6 +30,27 @@
     git push origin source
 ```
 
+## .git/config
+```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "octopress"]
+	url = git://github.com/imathis/octopress.git
+	fetch = +refs/heads/*:refs/remotes/octopress/*
+[branch "source"]
+	remote = origin
+	merge = refs/heads/master
+[remote "origin"]
+	url = git@github.com:tappsi/tappsi.github.io.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = octopress
+	merge = refs/heads/master
+```
+
 ## Octopress Plugins - Usage & Examples
 
 [Insert image](http://octopress.org/docs/plugins/image-tag/):
