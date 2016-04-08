@@ -70,6 +70,23 @@ Repository url: https://github.com/tappsi/tappsi.github.io
 	merge = refs/heads/master
 ```
 
+## Possible error messages:
+
+* Rejected: [pushing error to GitHub](http://stackoverflow.com/questions/19619280/octopress-pushing-error-to-github)
+
+```
+$ rake deploy
+............
+ ! [rejected]        master -> master (non-fast-forward)
+error: failed to push some refs to 'https://github.com/tappsi/tappsi.github.io'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. Integrate the remote changes (e.g.
+hint: 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+
+Solution: [http://stackoverflow.com/a/21371914/914332](http://stackoverflow.com/a/21371914/914332)
+
 ## Octopress Plugins - Usage & Examples
 
 [Insert image](http://octopress.org/docs/plugins/image-tag/):
