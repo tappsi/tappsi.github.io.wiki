@@ -5,27 +5,34 @@
     git@github.com:tappsi/tappsi.github.io.git
     gem install bundle
     bundler install
+```
 
+2. Switch to `source` branch.
+
+3. Create [deployment directory](http://octopress.org/docs/deploying/github/): 
+
+```
     mkdir _deploy
 ```
 
-2. Switch to ``source` branch.
-
-3. [Create a new post](http://octopress.org/docs/blogging/)
+5. [Create a new post](http://octopress.org/docs/blogging/)
 ```
     rake new_post["title"]
 ```
-4. Generate & Preview
+
+6. Generate & Preview
 ```
     rake generate   # Generates posts and pages into the public directory
     rake watch      # Watches source/ and sass/ for changes and regenerates
     rake preview    # Watches, and mounts a webserver at http://localhost:4000
 ```
-5. Deploy
+
+7. Deploy
 ```
     rake deploy
 ```
-6. Don't forget to commit the source for your blog
+
+8. Don't forget to commit the source for your blog
 ```
     git add .
     git commit -m 'your message'
