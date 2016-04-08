@@ -15,24 +15,24 @@
     mkdir _deploy
 ```
 
-5. [Create a new post](http://octopress.org/docs/blogging/)
+4. [Create a new post](http://octopress.org/docs/blogging/)
 ```
     rake new_post["title"]
 ```
 
-6. Generate & Preview
+5. Generate & Preview
 ```
     rake generate   # Generates posts and pages into the public directory
     rake watch      # Watches source/ and sass/ for changes and regenerates
     rake preview    # Watches, and mounts a webserver at http://localhost:4000
 ```
 
-7. Deploy
+6. Deploy
 ```
     rake deploy
 ```
 
-8. Don't forget to commit the source for your blog
+7. Don't forget to commit the source for your blog
 ```
     git add .
     git commit -m 'your message'
