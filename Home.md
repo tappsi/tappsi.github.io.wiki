@@ -5,6 +5,8 @@
     git@github.com:tappsi/tappsi.github.io.git
     gem install bundle
     bundler install
+
+    mkdir _deploy
 ```
 
 2. Switch to ``source` branch.
