@@ -15,6 +15,16 @@
     mkdir _deploy
 ```
 
+* Set up Octopress site to publish to your projects gh-pages repository
+
+```
+$ rake setup_github_pages
+Enter the read/write url for your repository
+(For example, 'git@github.com:your_username/your_username.github.io.git)
+           or 'https://github.com/your_username/your_username.github.io')
+Repository url: https://github.com/tappsi/tappsi.github.io
+```
+
 * [Create a new post](http://octopress.org/docs/blogging/)
 ```
     rake new_post["title"]
