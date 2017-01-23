@@ -3,11 +3,38 @@
 * Clone the repository
 ```
     git@github.com:tappsi/tappsi.github.io.git
-    gem install bundle
-    bundler install
+```
+
+* Your git config:
+
+```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "octopress"]
+	url = git://github.com/imathis/octopress.git
+	fetch = +refs/heads/*:refs/remotes/octopress/*
+[branch "source"]
+	remote = origin
+	merge = refs/heads/master
+[remote "origin"]
+	url = git@github.com:tappsi/tappsi.github.io.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = octopress
+	merge = refs/heads/master
 ```
 
 * Switch to `source` branch.
+
+* Install libs
+
+```
+    gem install bundle
+    bundler install
+```
 
 * Create [deployment directory](http://octopress.org/docs/deploying/github/): 
 
@@ -47,27 +74,6 @@ Repository url: https://github.com/tappsi/tappsi.github.io
     git add .
     git commit -m 'your message'
     git push origin source
-```
-
-## .git/config
-```
-[core]
-	repositoryformatversion = 0
-	filemode = true
-	bare = false
-	logallrefupdates = true
-[remote "octopress"]
-	url = git://github.com/imathis/octopress.git
-	fetch = +refs/heads/*:refs/remotes/octopress/*
-[branch "source"]
-	remote = origin
-	merge = refs/heads/master
-[remote "origin"]
-	url = git@github.com:tappsi/tappsi.github.io.git
-	fetch = +refs/heads/*:refs/remotes/origin/*
-[branch "master"]
-	remote = octopress
-	merge = refs/heads/master
 ```
 
 ## Possible error messages:
